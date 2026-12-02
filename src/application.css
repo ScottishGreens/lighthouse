@@ -71,6 +71,7 @@
   --color-red-5: var(--oc-red-5);
   --color-red-8: var(--oc-red-8);
   --color-green-1: var(--oc-green-1);
+  --color-green-5: var(--oc-green-5);
   --color-green-8: var(--oc-green-8);
 
   --color-mint-500: oklch(0.72 0.11 178);

@@ -19,17 +19,21 @@
     }
   }
 
+  .icon-email:not(:has(svg)) {
+    @apply bg-none;
+  }
 
   span.helpdesk-message-date {
     @apply text-gray-9 text-base text-nowrap;
   }
 
   .note-message-head {
-    @apply flex text-gray-9 gap-2 items-center flatbox overflow-hidden;
+    @apply flex my-2 text-gray-9 gap-2 items-center flatbox overflow-hidden;
 
     .icon-email {
       @apply text-nowrap;
     }
+
 
     a {
       @apply text-gray-9;
@@ -38,6 +42,10 @@
     > span.contact {
       @apply grow-1;
     }
+  }
+
+  .helpdesk-message-date.viewed::after {
+    @apply static text-green-5 ps-1;
   }
 
   table.excerpt.index {

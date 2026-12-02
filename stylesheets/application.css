@@ -59,6 +59,7 @@
     --color-red-1: var(--oc-red-1);
     --color-red-8: var(--oc-red-8);
     --color-green-1: var(--oc-green-1);
+    --color-green-5: var(--oc-green-5);
     --color-green-8: var(--oc-green-8);
     --my-line-height: 1.5;
   }
@@ -1575,7 +1576,7 @@ body.controller-issues.action-show div.dynamicEditField {
   }
   ul.journal-details {
     margin-inline: 0px;
-    margin-block: var(--spacing);
+    margin-block: calc(var(--spacing) * 3);
     > li {
       margin-block-end: var(--spacing);
     }
@@ -1617,6 +1618,7 @@ div.description, div.attributes {
   padding-inline: calc(var(--spacing) * 2);
   padding-block: calc(var(--spacing) * 2);
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: calc(var(--spacing) * 2);
   span.ticket_customer {
@@ -1863,6 +1865,9 @@ p.nodata {
     display: block;
   }
 }
+#wrapper .icon-email:not(:has(svg)) {
+  background-image: none;
+}
 #wrapper span.helpdesk-message-date {
   font-size: var(--text-base);
   line-height: var(--tw-leading, var(--text-base--line-height));
@@ -1870,6 +1875,7 @@ p.nodata {
   color: var(--color-gray-9);
 }
 #wrapper .note-message-head {
+  margin-block: calc(var(--spacing) * 2);
   margin-block-end: calc(var(--spacing) * 2);
   border-radius: var(--radius-md);
   border-style: var(--tw-border-style);
@@ -1891,6 +1897,11 @@ p.nodata {
   > span.contact {
     flex-grow: 1;
   }
+}
+#wrapper .helpdesk-message-date.viewed::after {
+  position: static;
+  padding-inline-start: var(--spacing);
+  color: var(--color-green-5);
 }
 #wrapper table.excerpt.index {
   border-style: var(--tw-border-style);

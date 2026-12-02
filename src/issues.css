@@ -122,7 +122,7 @@ body.controller-issues.action-show {
   }
 
   ul.journal-details {
-    @apply mx-0 my-1;
+    @apply mx-0 my-3;
 
     > li {
       @apply mbe-1;
@@ -161,7 +161,7 @@ div.attributes {
 
 
 #ticket_data {
-  @apply flatbox flex gap-2 items-center order-first;
+  @apply flatbox flex flex-wrap gap-2 items-center order-first;
 
   span.ticket_customer {
     @apply !text-wrap grow-1;
